@@ -1,10 +1,4 @@
-from pathlib import Path
-import zipfile
-
-root = Path("/mnt/data/Portfolio-Aurora-Final/Portfolio-main")
-readme = """<div align="center">
-
-# ✨ Pranav Dere
+ Pranav Dere
 
 ### Entry-Level Software Developer · MCA Student · Problem Solver
 
